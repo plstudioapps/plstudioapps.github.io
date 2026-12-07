@@ -88,15 +88,15 @@ a:focus-visible {
 }
 
 .brand-mark {
-  display: grid;
-  width: 2.3rem;
-  height: 2.3rem;
-  place-items: center;
+  display: block;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex: 0 0 auto;
+  object-fit: cover;
   border: 1px solid rgba(255, 255, 255, 0.22);
   border-radius: 0.75rem;
-  background: linear-gradient(145deg, var(--purple), #5b42d0 60%, #362b82);
-  box-shadow: 0 10px 30px rgba(93, 66, 208, 0.35);
-  color: white;
+  background: #fdf5ea;
+  box-shadow: 0 10px 30px rgba(254, 87, 41, 0.22);
 }
 
 nav {
